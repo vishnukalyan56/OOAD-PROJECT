@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.DS_Store
+paths.txt
+paths_utf8.txt
